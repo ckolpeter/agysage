@@ -1,0 +1,37 @@
+name: 問題回報 / Bug report
+description: 小工具顯示錯誤、當掉或抓不到資料
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "⚠️ 請勿貼上 hub_*.json 的內容、csrfToken 或任何登入憑證。Never paste the contents of hub_*.json, a csrfToken or any credentials."
+  - type: dropdown
+    id: os
+    attributes:
+      label: 作業系統 / OS
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Agysage 版本 / Version, placeholder: v0.1.0 }
+    validations: { required: true }
+  - type: input
+    id: antigravity
+    attributes:
+      label: Antigravity 版本 / Antigravity version
+      description: Agysage 設定頁最上方會顯示 language server 版本 / shown at the top of Agysage's Settings
+      placeholder: language server 2.40.0
+  - type: dropdown
+    id: plan
+    attributes:
+      label: 方案 / Plan
+      options: [Google AI Pro, Google AI Ultra, Workspace / 企業, Free, 其他 / Other]
+  - type: textarea
+    id: what
+    attributes:
+      label: 發生了什麼 / What happened
+      description: 小工具上的錯誤訊息、截圖（請遮住個人資訊）
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: 重現步驟 / Steps to reproduce }

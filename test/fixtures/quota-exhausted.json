@@ -1,0 +1,20 @@
+{
+  "response": {
+    "groups": [
+      {
+        "displayName": "Gemini Models",
+        "buckets": [
+          { "bucketId": "gemini-weekly", "window": "weekly", "remainingFraction": 0.5, "resetTime": "+4d" },
+          { "bucketId": "gemini-5h", "window": "5h", "remainingFraction": 0.02, "resetTime": "+30m" }
+        ]
+      },
+      {
+        "displayName": "Claude and GPT models",
+        "buckets": [
+          { "bucketId": "3p-weekly", "window": "weekly", "remainingFraction": 0.3, "resetTime": "+2d" },
+          { "bucketId": "3p-5h", "window": "5h", "resetTime": "+2h" }
+        ]
+      }
+    ]
+  }
+}
